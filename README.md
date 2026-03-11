@@ -1,4 +1,6 @@
 # Generic OpenTelemetry Process Monitoring Framework for Instana
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Flaplaque%2Finstana_plugins.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Flaplaque%2Finstana_plugins?ref=badge_shield)
+
 
 An extensible framework for creating custom Instana plugins that monitor any processes using OpenTelemetry. This repository provides a robust, reusable foundation for process monitoring with Strategy₿ implementations as reference examples.
 
@@ -581,3 +583,6 @@ For a detailed history of changes and improvements, see the [Release Notes](docs
 [MIT License](LICENSE)
 
 Copyright © 2025 laplaque/instana_plugins Contributors
+
+
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Flaplaque%2Finstana_plugins.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Flaplaque%2Finstana_plugins?ref=badge_large)
